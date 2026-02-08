@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Renuka Bhargavi — UI/UX Designer & Engineer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css?v=3" />
+</head>
+<body>
+
+  <header class="site-header site-header--minimal">
+    <div class="container header-inner">
+      <div class="header-left">
+        <button class="nav-toggle nav-toggle--menu" aria-label="Toggle menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+        <span class="header-menu-label">Menu</span>
+      </div>
+      <nav class="nav" aria-label="Main">
+        <a href="#work">Work</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a href="#" class="header-initials">Renuka.</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero (Edwin-style: black, headline + cursor, summary, scroll circle) -->
+    <section class="hero hero--minimal">
+      <div class="hero-bg-pattern" aria-hidden="true">
+        <svg viewBox="0 0 500 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M0 100 Q120 60 220 100 T440 100" stroke="rgba(255,255,255,0.07)" stroke-width="0.6"/>
+          <path d="M20 180 Q140 140 260 180 T500 180" stroke="rgba(255,255,255,0.05)" stroke-width="0.5"/>
+          <path d="M0 260 Q100 220 200 260 T400 260" stroke="rgba(255,255,255,0.06)" stroke-width="0.5"/>
+          <path d="M60 320 Q180 280 300 320 T500 320" stroke="rgba(255,255,255,0.04)" stroke-width="0.5"/>
+          <path d="M80 360 Q160 330 240 360 T420 360" stroke="rgba(255,255,255,0.05)" stroke-width="0.5"/>
+        </svg>
+      </div>
+      <div class="container hero-inner">
+        <h1 class="hero-headline hero-headline--minimal">
+          <span class="hero-headline-prefix">Designing thoughtful digital experiences with </span>
+          <span class="hero-headline-accent" id="hero-typed">Figma, UX, and engineering.</span>
+          <span class="hero-cursor" id="hero-cursor" aria-hidden="true">|</span>
+        </h1>
+        <p class="hero-summary hero-summary--minimal">
+          Passionately creating innovative digital experiences, rooted in user needs. I'm Renuka Bhargavi — UI/UX designer focused on clean interfaces, Figma, and scalable solutions.
+        </p>
+      </div>
+      <a href="#work" class="hero-scroll-circle" aria-label="Scroll to work">
+        <span class="hero-scroll-dot"></span>
+      </a>
+    </section>
+
+    <!-- Selected Work / Experience (case-study cards) -->
+    <section id="work" class="section section-work">
+      <div class="container">
+        <h2 class="ref-section-head">Selected Work</h2>
+        <p class="section-sub">Experience</p>
+        <div class="case-grid">
+          <article class="case-card" data-reveal>
+            <div class="case-card-inner">
+              <span class="case-role">SDE Intern</span>
+              <h3 class="case-company">NDMatrix</h3>
+              <span class="case-date">Jan 2026 – Present</span>
+              <p class="case-desc">Software engineering and product development — scalable systems and real-world solutions.</p>
+            </div>
+          </article>
+          <article class="case-card" data-reveal>
+            <div class="case-card-inner">
+              <span class="case-role">AI Intern</span>
+              <h3 class="case-company">Infor</h3>
+              <span class="case-date">Jul 2025 – Oct 2025</span>
+              <p class="case-desc">AI models and enterprise solutions — preprocessing, evaluation, and research.</p>
+            </div>
+          </article>
+          <article class="case-card" data-reveal>
+            <div class="case-card-inner">
+              <span class="case-role">App Development Intern</span>
+              <h3 class="case-company">IEEE</h3>
+              <span class="case-date">May 2024 – Jun 2024</span>
+              <p class="case-desc">Designed mobile UI/UX in Figma — prototyping and usability testing for ICMACC'24 app.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Achievement -->
+    <section class="section section-achievement">
+      <div class="container">
+        <h2 class="ref-section-head">Featured Achievement</h2>
+        <article class="achievement-card" data-reveal>
+          <div class="achievement-card-inner">
+            <span class="achievement-badge">Rank 21 / 4000+</span>
+            <h3 class="achievement-title">5G & 6G Hackathon — Govt. of India</h3>
+            <p class="achievement-desc">Built an emergency wildlife monitoring and alert system — recognized among top teams nationwide.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Design Skills -->
+    <section id="skills" class="section section-skills">
+      <div class="container">
+        <h2 class="ref-section-head">Design Skills</h2>
+        <p class="section-sub">UI/UX centered</p>
+        <div class="skills-pills" data-reveal>
+          <span class="skill-pill">Figma</span>
+          <span class="skill-pill">UI Design</span>
+          <span class="skill-pill">UX Research</span>
+          <span class="skill-pill">Prototyping</span>
+          <span class="skill-pill">Interaction Design</span>
+          <span class="skill-pill">Design Systems</span>
+          <span class="skill-pill">AI + Automation</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Certificates -->
+    <section class="section section-certificates">
+      <div class="container">
+        <h2 class="ref-section-head">Certificates</h2>
+        <div class="pills-wrap" data-reveal>
+          <span class="pill">International MUN — UN Women Committee</span>
+          <span class="pill">UI/UX Assessment — CareerNinja</span>
+          <span class="pill">MATLAB Onramp — MathWorks</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section section-contact">
+      <div class="container">
+        <h2 class="contact-headline">Get in touch.<br />And let's get to work.</h2>
+        <p class="contact-note">Have a project in mind? I'd love to hear about it.</p>
+        <div class="contact-block" data-reveal>
+          <div class="contact-person">
+            <strong class="contact-name">Renuka Bhargavi</strong>
+            <span class="contact-role">UI/UX Designer & Engineer</span>
+          </div>
+          <a href="mailto:todabindirenuka29@gmail.com" class="contact-link">todabindirenuka29@gmail.com</a>
+          <a href="https://linkedin.com/in/renuka-bhargavi" target="_blank" rel="noopener noreferrer" class="contact-link">LinkedIn →</a>
+          <a href="tel:+919876543210" class="contact-link">+91 98765 43210</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <nav class="footer-nav">
+        <a href="#work">Work</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <p class="footer-copy">© <span id="year"></span> Renuka Bhargavi</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
